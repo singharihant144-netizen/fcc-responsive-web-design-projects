@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML and CSS Documentation</title>
+<style>
+body { font-family: Arial, Helvetica, sans-serif; color: #4d4e53; line-height: 1.6; margin: 0; }
+#navbar { position: fixed; top: 0; left: 0; width: 300px; height: 100%; border-right: 1px solid #ccc; background: #fff; overflow-y: auto; }
+#navbar header { font-size: 1.8em; text-align: center; padding: 15px; }
+#navbar ul { list-style: none; padding: 0; margin: 0; }
+#navbar li { border-top: 1px solid #ccc; }
+.nav-link { display: block; padding: 12px 20px; text-decoration: none; color: #4d4e53; }
+.nav-link:hover { background: #eee; }
+#main-doc { margin-left: 320px; padding: 20px 40px; }
+#main-doc header { font-size: 1.8em; }
+code { display: block; background: #f7f7f7; padding: 15px; margin: 10px 0; border-radius: 5px; white-space: pre-wrap; }
+@media (max-width: 800px) {
+#navbar { position: relative; width: 100%; height: auto; border-right: none; border-bottom: 1px solid #ccc; }
+#main-doc { margin-left: 0; padding: 20px; }
+}
+</style>
+</head>
+<body>
+<nav id="navbar">
+<header>HTML and CSS Documentation</header>
+<ul>
+<li><a class="nav-link" href="#Introduction">Introduction</a></li>
+<li><a class="nav-link" href="#HTML_Basics">HTML Basics</a></li>
+<li><a class="nav-link" href="#CSS_Basics">CSS Basics</a></li>
+<li><a class="nav-link" href="#Responsive_Design">Responsive Design</a></li>
+<li><a class="nav-link" href="#Flexbox_and_Grid">Flexbox and Grid</a></li>
+<li><a class="nav-link" href="#Reference">Reference</a></li>
+</ul>
+</nav>
+<main id="main-doc">
+<section class="main-section" id="Introduction">
+<header>Introduction</header>
+<p>HTML (HyperText Markup Language) is the standard markup language for creating web pages. CSS (Cascading Style Sheets) describes how HTML elements are displayed on screen.</p>
+<p>Together, HTML and CSS are the foundation of every website. HTML provides the structure and content, while CSS provides the layout, colors, and typography.</p>
+<code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;&lt;title&gt;My Page&lt;/title&gt;&lt;/head&gt;
+  &lt;body&gt;Hello, world!&lt;/body&gt;
+&lt;/html&gt;</code>
+<ul><li>HTML defines headings, paragraphs, links, images, and forms.</li><li>CSS controls spacing, fonts, colors, and responsive layout.</li></ul>
+</section>
+<section class="main-section" id="HTML_Basics">
+<header>HTML Basics</header>
+<p>An HTML element is defined by a start tag, some content, and an end tag. Elements can be nested inside other elements.</p>
+<p>Common elements include headings, paragraphs, lists, links, and images. Semantic elements such as header, main, section, article, nav, and footer describe the meaning of the content they contain.</p>
+<code>&lt;h1&gt;Main Heading&lt;/h1&gt;
+&lt;p&gt;A paragraph of text.&lt;/p&gt;
+&lt;a href="https://example.com"&gt;A link&lt;/a&gt;</code>
+<ul><li>Use one h1 per page for the main topic.</li><li>Always add alt text to images for accessibility.</li></ul>
+</section>
+<section class="main-section" id="CSS_Basics">
+<header>CSS Basics</header>
+<p>CSS rules consist of a selector and a declaration block. The selector targets the elements to style, and the declarations set property values.</p>
+<p>You can apply CSS inline, in a style element, or in an external stylesheet. External stylesheets keep your markup clean and are easy to reuse across pages.</p>
+<code>p {
+  color: #333;
+  font-size: 16px;
+  line-height: 1.6;
+}</code>
+<ul><li>Use classes for reusable styles.</li><li>Use ids sparingly, mainly for unique elements.</li></ul>
+</section>
+<section class="main-section" id="Responsive_Design">
+<header>Responsive Design</header>
+<p>Responsive design makes web pages look good on all devices. It uses fluid layouts, flexible images, and media queries.</p>
+<p>A media query applies different styles depending on the viewport width, so a layout can change from multiple columns on a desktop to a single column on a phone.</p>
+<code>@media (max-width: 800px) {
+  .container {
+    flex-direction: column;
+  }
+}</code>
+<ul><li>Always include the viewport meta tag.</li><li>Test layouts at several screen widths.</li></ul>
+</section>
+<section class="main-section" id="Flexbox_and_Grid">
+<header>Flexbox and Grid</header>
+<p>Flexbox is a one-dimensional layout model for arranging items in a row or a column, with easy alignment and distribution of space.</p>
+<p>CSS Grid is a two-dimensional layout system for rows and columns at the same time, ideal for overall page layouts.</p>
+<code>.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+}</code>
+<ul><li>Use Flexbox for components such as navigation bars and cards.</li><li>Use Grid for page-level layouts.</li></ul>
+</section>
+<section class="main-section" id="Reference">
+<header>Reference</header>
+<p>All of the documentation in this page is based on the freeCodeCamp Responsive Web Design curriculum and the MDN Web Docs.</p>
+<p>For more detail, see the MDN pages for HTML elements, CSS properties, Flexbox, and Grid.</p>
+<code>https://developer.mozilla.org/en-US/docs/Web/HTML
+https://developer.mozilla.org/en-US/docs/Web/CSS</code>
+</section>
+</main>
+<script src="https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js"></script>
+</body>
+</html>
