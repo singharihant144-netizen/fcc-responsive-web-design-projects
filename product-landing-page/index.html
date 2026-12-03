@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Original Trombones</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: Arial, Helvetica, sans-serif; background: #eee; margin: 0; padding-top: 80px; }
+#header { position: fixed; top: 0; left: 0; width: 100%; display: flex; justify-content: space-between; align-items: center; background: #eee; padding: 10px 20px; z-index: 10; }
+#header-img { width: 300px; max-width: 100%; }
+#nav-bar ul { display: flex; list-style: none; gap: 40px; margin: 0; padding: 0; }
+.nav-link { text-decoration: none; color: #000; }
+#hero { text-align: center; padding: 20px; }
+#hero h2 { font-size: 1.5em; }
+#form { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+#email { width: 280px; padding: 8px; }
+#submit { background: #f1c40f; border: none; padding: 10px 25px; font-weight: bold; cursor: pointer; }
+#features { max-width: 800px; margin: 40px auto; padding: 0 20px; }
+#features h2 { font-size: 1.3em; }
+#how-it-works { text-align: center; margin: 40px 0; }
+#video { width: 560px; max-width: 100%; height: 315px; }
+#pricing { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; padding: 20px; }
+.product { border: 1px solid #000; width: 300px; text-align: center; background: #fff; }
+.product h3 { background: #ddd; margin: 0; padding: 10px; }
+.product h4 { font-size: 1.4em; }
+.product button { background: #f1c40f; border: none; padding: 10px 20px; margin: 15px; cursor: pointer; }
+footer { text-align: center; padding: 20px; background: #ddd; }
+@media (max-width: 700px) {
+#header { flex-direction: column; }
+#nav-bar ul { flex-direction: column; gap: 5px; text-align: center; }
+body { padding-top: 150px; }
+#pricing { flex-direction: column; align-items: center; }
+}
+</style>
+</head>
+<body>
+<header id="header">
+<img id="header-img" src="https://cdn.freecodecamp.org/testable-projects-fcc/images/product-landing-page-logo.png" alt="Original Trombones logo">
+<nav id="nav-bar">
+<ul>
+<li><a class="nav-link" href="#features">Features</a></li>
+<li><a class="nav-link" href="#how-it-works">How It Works</a></li>
+<li><a class="nav-link" href="#pricing">Pricing</a></li>
+</ul>
+</nav>
+</header>
+<section id="hero">
+<h2>Handcrafted, home-made masterpieces</h2>
+<form id="form" action="https://www.freecodecamp.com/email-submit">
+<input type="email" id="email" name="email" placeholder="Enter your email address" required>
+<input type="submit" id="submit" value="Get Started">
+</form>
+</section>
+<section id="features">
+<h2>Premium Materials</h2>
+<p>Our trombones use the shiniest brass which is sourced locally. This will increase the longevity of your purchase.</p>
+<h2>Fast Shipping</h2>
+<p>We make sure you receive your trombone as soon as we have finished making it. We also provide free returns if you are not satisfied.</p>
+<h2>Quality Assurance</h2>
+<p>For every purchase you make, we will ensure there are no damages or faults and we will check and test the pitch of your instrument.</p>
+</section>
+<section id="how-it-works">
+<iframe id="video" src="https://www.youtube-nocookie.com/embed/y8Yv4pnO7qc" title="How it works" frameborder="0" allowfullscreen></iframe>
+</section>
+<section id="pricing">
+<div class="product">
+<h3>Tenor Trombone</h3>
+<h4>$600</h4>
+<p>Great for beginners and students.</p>
+<button>Select</button>
+</div>
+<div class="product">
+<h3>Bass Trombone</h3>
+<h4>$900</h4>
+<p>A deeper sound for serious players.</p>
+<button>Select</button>
+</div>
+<div class="product">
+<h3>Valve Trombone</h3>
+<h4>$1200</h4>
+<p>Plays similar to a trumpet, great for jazz.</p>
+<button>Select</button>
+</div>
+</section>
+<footer>
+<p>Original Trombones &copy; 2026</p>
+</footer>
+<script src="https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js"></script>
+</body>
+</html>
